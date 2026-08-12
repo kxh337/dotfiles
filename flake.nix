@@ -27,11 +27,11 @@
   {
     homeConfigurations."chromebook" =
       home-manager.lib.homeManagerConfiguration {
-        inherit system pkgs;
+        inherit pkgs;
         modules = [
           home-manager.nixosModules.home-manager
           {
-            #home-manager.users.khitomi337 = import ./users/khitomi337;
+            home-manager.users.khitomi337 = import ./users/khitomi337;
           }
         ];
     };
